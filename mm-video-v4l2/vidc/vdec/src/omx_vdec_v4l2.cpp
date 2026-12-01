@@ -48,6 +48,11 @@ ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 #include <unistd.h>
 #include <errno.h>
 #include "omx_vdec.h"
+
+// NOV19_COMPAT_FALLBACK: source newer than GREE kernel UAPI header
+#ifndef VDEC_YUV_FORMAT_NV12_TP10_UBWC
+#define VDEC_YUV_FORMAT_NV12_TP10_UBWC VDEC_YUV_FORMAT_NV12_UBWC
+#endif
 #include <fcntl.h>
 #include <limits.h>
 #include <stdlib.h>
