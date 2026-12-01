@@ -98,6 +98,8 @@ libmm-venc-inc      += $(call project-path-for,qcom-media)/mm-video-v4l2/vidc/co
 libmm-venc-inc      += $(call project-path-for,qcom-media)/mm-core/inc
 libmm-venc-inc      += $(call project-path-for,qcom-media)/libstagefrighthw
 libmm-venc-inc      += $(TARGET_OUT_HEADERS)/qcom/display
+# g0335d: real handle layout comes from libgralloc1 (see inc/gralloc_priv.h)
+libmm-venc-inc      += $(TOP)/hardware/qcom/display/msm8996/libgralloc1
 libmm-venc-inc      += $(TARGET_OUT_HEADERS)/adreno
 libmm-venc-inc      += frameworks/native/include/media/hardware
 libmm-venc-inc      += frameworks/native/libs/nativewindow/include/

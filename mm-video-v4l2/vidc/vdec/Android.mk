@@ -71,6 +71,8 @@ include $(CLEAR_VARS)
 
 # Common Includes
 libmm-vdec-inc          := $(LOCAL_PATH)/inc
+# g0335d: real handle layout comes from libgralloc1 (see inc/gralloc_priv.h)
+libmm-vdec-inc          += $(TOP)/hardware/qcom/display/msm8996
 libmm-vdec-inc          += $(call project-path-for,qcom-media)/mm-video-v4l2/vidc/common/inc
 libmm-vdec-inc          += $(call project-path-for,qcom-media)/mm-core/inc
 libmm-vdec-inc          += $(TARGET_OUT_HEADERS)/qcom/display
